@@ -1,0 +1,1024 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Phan chí vỹ | License Key 1H & CTV</title>
+  <style>
+    :root {
+      --bg: #0b1120;
+      --card: #111827;
+      --card-2: #0f172a;
+      --border: #1f2937;
+      --primary: #2563eb;
+      --primary-hover: #1d4ed8;
+      --cyan: #38bdf8;
+      --text: #f3f4f6;
+      --muted: #9ca3af;
+      --success: #10b981;
+      --warning: #f59e0b;
+      --danger: #ef4444;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.45;
+      padding-bottom: 40px;
+    }
+
+    button, input, textarea {
+      font-family: inherit;
+      touch-action: manipulation;
+    }
+
+    button {
+      cursor: pointer;
+      pointer-events: auto;
+      border: none;
+    }
+
+    .container {
+      max-width: 560px;
+      margin: 0 auto;
+      padding: 12px;
+    }
+
+    /* Header */
+    .header {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .logo {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      background: var(--primary);
+      color: #fff;
+      font-weight: 800;
+      font-size: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .brand-text h1 {
+      font-size: 15px;
+      font-weight: 700;
+      color: #fff;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .brand-text p {
+      font-size: 11px;
+      color: var(--muted);
+    }
+
+    .header-actions {
+      display: flex;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
+    /* Buttons */
+    .btn {
+      padding: 9px 12px;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 600;
+      transition: opacity 0.15s;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+    }
+
+    .btn:active { opacity: 0.8; }
+    .btn-primary { background: var(--primary); color: #fff; }
+    .btn-dark { background: #1f2937; color: var(--text); border: 1px solid #374151; }
+    .btn-warning { background: var(--warning); color: #111827; }
+    .btn-success { background: var(--success); color: #fff; }
+    .btn-danger { background: var(--danger); color: #fff; }
+    .btn-sm { padding: 7px 10px; font-size: 12px; }
+    .btn-full { width: 100%; }
+
+    /* Stats */
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .stat-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px;
+    }
+
+    .stat-label {
+      font-size: 11px;
+      color: var(--muted);
+      text-transform: uppercase;
+      margin-bottom: 4px;
+    }
+
+    .stat-value {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--cyan);
+    }
+
+    /* Quick Actions */
+    .action-bar {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    /* Card */
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px;
+      margin-bottom: 12px;
+    }
+
+    .card-title {
+      font-size: 14px;
+      font-weight: 700;
+      color: #fff;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .badge {
+      font-size: 11px;
+      padding: 3px 8px;
+      border-radius: 999px;
+      font-weight: 600;
+      background: #1f2937;
+      color: var(--cyan);
+      border: 1px solid #374151;
+    }
+
+    .badge-ctv { color: var(--warning); border-color: rgba(245, 158, 11, 0.4); }
+    .badge-user { color: var(--success); border-color: rgba(16, 185, 129, 0.4); }
+
+    /* Buy Boxes */
+    .buy-box {
+      background: var(--card-2);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px;
+      margin-bottom: 10px;
+    }
+
+    .buy-box:last-child { margin-bottom: 0; }
+
+    .buy-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+    }
+
+    .buy-name { font-size: 14px; font-weight: 700; }
+    .buy-price { font-size: 14px; font-weight: 700; color: var(--cyan); }
+
+    .qty-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    .qty-ctrl {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .qty-btn {
+      width: 34px;
+      height: 34px;
+      border-radius: 8px;
+      background: #1f2937;
+      color: #fff;
+      font-size: 16px;
+      font-weight: 700;
+      border: 1px solid #374151;
+    }
+
+    .qty-input {
+      width: 50px;
+      height: 34px;
+      text-align: center;
+      background: var(--bg);
+      color: #fff;
+      border: 1px solid #374151;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .total-text {
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .total-text strong {
+      color: #fff;
+      font-size: 15px;
+    }
+
+    /* Locked CTV Banner */
+    .ctv-locked {
+      background: rgba(245, 158, 11, 0.08);
+      border: 1px solid rgba(245, 158, 11, 0.35);
+      border-radius: 10px;
+      padding: 12px;
+      font-size: 13px;
+      color: #fde68a;
+    }
+
+    .ctv-locked p { margin-bottom: 8px; }
+
+    /* Info Row */
+    .info-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      font-size: 13px;
+    }
+
+    .info-sub {
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    /* Leaderboard */
+    .rewards {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+
+    .reward-pill {
+      background: var(--card-2);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 8px;
+      font-size: 12px;
+      text-align: center;
+    }
+
+    .top-list {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .top-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: var(--card-2);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 9px 10px;
+      font-size: 13px;
+    }
+
+    .empty-state {
+      text-align: center;
+      font-size: 12px;
+      color: var(--muted);
+      padding: 14px 8px;
+      background: var(--card-2);
+      border: 1px dashed #374151;
+      border-radius: 8px;
+    }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.78);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 14px;
+      z-index: 1000;
+    }
+
+    .modal-backdrop.open { display: flex; }
+
+    .modal {
+      width: 100%;
+      max-width: 460px;
+      background: var(--card);
+      border: 1px solid #374151;
+      border-radius: 14px;
+      padding: 16px;
+      max-height: 90vh;
+      overflow-y: auto;
+    }
+
+    .modal-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+    }
+
+    .modal-header h2 { font-size: 16px; color: #fff; }
+
+    .close-btn {
+      width: 30px;
+      height: 30px;
+      border-radius: 8px;
+      background: #1f2937;
+      color: #fff;
+      font-size: 16px;
+    }
+
+    .tabs {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 6px;
+      background: var(--card-2);
+      padding: 4px;
+      border-radius: 10px;
+      margin-bottom: 12px;
+    }
+
+    .tab-btn {
+      padding: 8px;
+      border-radius: 8px;
+      background: transparent;
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 600;
+    }
+
+    .tab-btn.active {
+      background: var(--primary);
+      color: #fff;
+    }
+
+    .field { margin-bottom: 10px; }
+    .field label {
+      display: block;
+      font-size: 12px;
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+
+    .field input, .field textarea {
+      width: 100%;
+      padding: 10px;
+      border-radius: 8px;
+      border: 1px solid #374151;
+      background: var(--bg);
+      color: #fff;
+      font-size: 14px;
+    }
+
+    .hint {
+      font-size: 12px;
+      color: var(--muted);
+      background: var(--card-2);
+      border: 1px solid var(--border);
+      padding: 8px 10px;
+      border-radius: 8px;
+      margin-bottom: 12px;
+    }
+
+    .key-item {
+      background: var(--card-2);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 10px;
+      margin-bottom: 8px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .key-code {
+      font-family: monospace;
+      font-size: 13px;
+      color: var(--cyan);
+      word-break: break-all;
+    }
+
+    .admin-section {
+      border-top: 1px solid var(--border);
+      padding-top: 12px;
+      margin-top: 12px;
+    }
+
+    .admin-section h3 {
+      font-size: 13px;
+      margin-bottom: 8px;
+      color: #fff;
+    }
+
+    /* Toast */
+    #toast {
+      position: fixed;
+      bottom: 18px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: #1f2937;
+      color: #fff;
+      border: 1px solid #374151;
+      padding: 10px 16px;
+      border-radius: 10px;
+      font-size: 13px;
+      z-index: 2000;
+      display: none;
+      max-width: 92vw;
+      text-align: center;
+    }
+
+    #toast.show { display: block; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <header class="header">
+      <div class="brand">
+        <div class="logo">P</div>
+        <div class="brand-text">
+          <h1>Phan chí vỹ</h1>
+          <p>License Key 1H &amp; CTV</p>
+        </div>
+      </div>
+      <div class="header-actions">
+        <button type="button" class="btn btn-primary btn-sm" id="btnOpenAuth">Đăng Nhập</button>
+        <button type="button" class="btn btn-warning btn-sm" id="btnOpenAdmin">Admin</button>
+      </div>
+    </header>
+
+    <!-- Stats -->
+    <section class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-label">Số dư khả dụng</div>
+        <div class="stat-value" id="statBalance">0 đ</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Tổng đã chi tiêu</div>
+        <div class="stat-value" id="statSpent">0 đ</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Key còn trong kho</div>
+        <div class="stat-value" id="statStock">0</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Tổng đã nạp</div>
+        <div class="stat-value" id="statDeposited">0 đ</div>
+      </div>
+    </section>
+
+    <!-- Action Bar -->
+    <section class="action-bar">
+      <button type="button" class="btn btn-primary btn-sm" id="btnJumpBuy">Mua Key</button>
+      <button type="button" class="btn btn-dark btn-sm" id="btnOpenMyKeys">Key Của Tôi</button>
+      <button type="button" class="btn btn-dark btn-sm" id="btnOpenDeposit">Nạp Tiền</button>
+    </section>
+
+    <!-- Buy Key Section -->
+    <section class="card" id="buySection">
+      <div class="card-title">
+        <span>Mua Key 1H Tự Động</span>
+        <span class="badge">Giao ngay</span>
+      </div>
+
+      <!-- Customer 700đ -->
+      <div class="buy-box">
+        <div class="buy-header">
+          <span class="buy-name">Gói Khách Lẻ (1 Giờ)</span>
+          <span class="buy-price">700 đ / key</span>
+        </div>
+        <div class="qty-row">
+          <div class="qty-ctrl">
+            <button type="button" class="qty-btn" id="qtyUserMinus">-</button>
+            <input type="number" class="qty-input" id="qtyUserInput" value="1" min="1" max="50" />
+            <button type="button" class="qty-btn" id="qtyUserPlus">+</button>
+          </div>
+          <div class="total-text">Tổng: <strong id="totalUser">700 đ</strong></div>
+        </div>
+        <button type="button" class="btn btn-primary btn-full" id="btnBuyUser">Mua Key Ngay (700đ/key)</button>
+      </div>
+
+      <!-- CTV 550đ (Locked by default unless Admin grants role === 'ctv') -->
+      <div id="ctvLockedBox" class="ctv-locked">
+        <p>🔒 <strong>Gói ưu đãi CTV 1 Giờ (550đ/key)</strong> chỉ mở khóa cho tài khoản CTV do <strong>Admin cấp riêng</strong>.</p>
+        <button type="button" class="btn btn-warning btn-sm" id="btnCtvLoginPrompt">Đăng nhập tài khoản CTV →</button>
+      </div>
+
+      <div id="ctvUnlockedBox" class="buy-box" style="display:none; border-color: rgba(245,158,11,0.45);">
+        <div class="buy-header">
+          <span class="buy-name" style="color: var(--warning);">Gói Ưu Đãi CTV (1 Giờ)</span>
+          <span class="buy-price" style="color: var(--warning);">550 đ / key</span>
+        </div>
+        <div class="qty-row">
+          <div class="qty-ctrl">
+            <button type="button" class="qty-btn" id="qtyCtvMinus">-</button>
+            <input type="number" class="qty-input" id="qtyCtvInput" value="1" min="1" max="100" />
+            <button type="button" class="qty-btn" id="qtyCtvPlus">+</button>
+          </div>
+          <div class="total-text">Tổng: <strong id="totalCtv">550 đ</strong></div>
+        </div>
+        <button type="button" class="btn btn-warning btn-full" id="btnBuyCtv">Mua Key CTV (550đ/key)</button>
+      </div>
+    </section>
+
+    <!-- Account Role Info -->
+    <section class="card">
+      <div class="info-row">
+        <div>
+          <strong>Phân Quyền Tài Khoản</strong>
+          <div class="info-sub" id="roleDesc">Quyền CTV (550đ/1h) do Admin cấp riêng.</div>
+        </div>
+        <span class="badge" id="roleBadge">Chưa đăng nhập</span>
+      </div>
+    </section>
+
+    <!-- Leaderboard -->
+    <section class="card">
+      <div class="card-title">
+        <span>Thi Đua Top</span>
+        <button type="button" class="btn btn-dark btn-sm" id="btnRefreshTop">Làm mới</button>
+      </div>
+      <div class="rewards">
+        <div class="reward-pill">🥇 Top 1: <strong style="color: var(--warning);">+10.000đ</strong></div>
+        <div class="reward-pill">🥈 Top 2: <strong style="color: var(--cyan);">+5.000đ</strong></div>
+      </div>
+      <div id="topList" class="top-list"></div>
+      <div id="topEmpty" class="empty-state">
+        Chưa có dữ liệu tài khoản thực tế trên hệ thống.
+      </div>
+    </section>
+  </div>
+
+  <!-- Auth Modal -->
+  <div class="modal-backdrop" id="authModal">
+    <div class="modal">
+      <div class="modal-header">
+        <h2>Tài Khoản</h2>
+        <button type="button" class="close-btn" data-close="authModal">&times;</button>
+      </div>
+      <div class="tabs">
+        <button type="button" class="tab-btn active" id="tabLogin">Đăng Nhập (CTV / Khách)</button>
+        <button type="button" class="tab-btn" id="tabRegister">Đăng Ký Khách Hàng</button>
+      </div>
+      <div class="field">
+        <label>Tên tài khoản *</label>
+        <input type="text" id="authUser" placeholder="Nhập tên tài khoản..." />
+      </div>
+      <div class="field">
+        <label>Mật khẩu *</label>
+        <input type="password" id="authPass" placeholder="Nhập mật khẩu..." />
+      </div>
+      <div class="hint" id="authHint">
+        Nếu đăng nhập bằng tài khoản CTV do Admin cấp, chuyên mục <strong>CTV 550đ/key 1h</strong> sẽ tự động mở khóa.
+      </div>
+      <button type="button" class="btn btn-primary btn-full" id="btnSubmitAuth">Đăng Nhập Ngay</button>
+      <button type="button" class="btn btn-danger btn-full" id="btnLogout" style="display:none; margin-top:8px;">Đăng Xuất</button>
+    </div>
+  </div>
+
+  <!-- Deposit Modal -->
+  <div class="modal-backdrop" id="depositModal">
+    <div class="modal">
+      <div class="modal-header">
+        <h2>Nạp Tiền</h2>
+        <button type="button" class="close-btn" data-close="depositModal">&times;</button>
+      </div>
+      <div class="hint">
+        Số tiền nạp tối thiểu là <strong>5.000 đ</strong>. Chuyển khoản đúng nội dung để Admin/Hệ thống cộng số dư.
+      </div>
+      <div class="field">
+        <label>Số tiền muốn nạp (VNĐ)</label>
+        <input type="number" id="depositAmount" value="5000" min="5000" step="1000" />
+      </div>
+      <button type="button" class="btn btn-success btn-full" id="btnCreateDeposit">Tạo Yêu Cầu Nạp</button>
+      <div id="depositInfo" class="hint" style="display:none; margin-top:10px;"></div>
+    </div>
+  </div>
+
+  <!-- My Keys Modal -->
+  <div class="modal-backdrop" id="keysModal">
+    <div class="modal">
+      <div class="modal-header">
+        <h2>Key Của Tôi</h2>
+        <button type="button" class="close-btn" data-close="keysModal">&times;</button>
+      </div>
+      <div id="myKeysList">
+        <div class="empty-state">Bạn chưa mua key nào.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Admin Modal -->
+  <div class="modal-backdrop" id="adminModal">
+    <div class="modal">
+      <div class="modal-header">
+        <h2>Quản Trị Admin</h2>
+        <button type="button" class="close-btn" data-close="adminModal">&times;</button>
+      </div>
+      <div class="field">
+        <label>Mã Admin (Admin Key)</label>
+        <input type="password" id="adminKeyInput" placeholder="Nhập mã Admin..." />
+      </div>
+
+      <div class="admin-section">
+        <h3>1. Nạp Key 1H vào kho</h3>
+        <div class="field">
+          <textarea id="adminKeysInput" rows="3" placeholder="Mỗi dòng 1 key..."></textarea>
+        </div>
+        <button type="button" class="btn btn-primary btn-full btn-sm" id="btnAdminAddKeys">Thêm Key Vào Kho</button>
+      </div>
+
+      <div class="admin-section">
+        <h3>2. Cộng số dư cho tài khoản</h3>
+        <div class="field">
+          <input type="text" id="adminBalanceUser" placeholder="Tên tài khoản..." />
+        </div>
+        <div class="field">
+          <input type="number" id="adminBalanceAmount" placeholder="Số tiền (VD: 10000)" />
+        </div>
+        <button type="button" class="btn btn-success btn-full btn-sm" id="btnAdminAddBalance">Cộng Tiền</button>
+      </div>
+
+      <div class="admin-section">
+        <h3>3. Cấp / Thu hồi quyền CTV (550đ/key)</h3>
+        <div class="field">
+          <input type="text" id="adminRoleUser" placeholder="Tên tài khoản cần đổi quyền..." />
+        </div>
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px;">
+          <button type="button" class="btn btn-warning btn-sm" id="btnAdminGrantCtv">Cấp quyền CTV</button>
+          <button type="button" class="btn btn-dark btn-sm" id="btnAdminRevokeCtv">Thu hồi về Khách</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast"></div>
+
+  <script>
+    const WORKER = "https://red-pine-398chivy.phanchivy260k.workers.dev";
+    const PRICES = { user: 700, ctv: 550 };
+
+    let authMode = "login";
+    let currentUser = JSON.parse(localStorage.getItem("pcv_user") || "null");
+    let myKeys = JSON.parse(localStorage.getItem("pcv_keys") || "[]");
+
+    const $ = (id) => document.getElementById(id);
+    const fmt = (n) => Number(n || 0).toLocaleString("vi-VN") + " đ";
+
+    function toast(msg) {
+      const el = $("toast");
+      el.textContent = msg;
+      el.classList.add("show");
+      clearTimeout(el._t);
+      el._t = setTimeout(() => el.classList.remove("show"), 2600);
+    }
+
+    function openModal(id) { $(id).classList.add("open"); }
+    function closeModal(id) { $(id).classList.remove("open"); }
+
+    async function api(path, options = {}) {
+      const res = await fetch(WORKER + path, {
+        ...options,
+        headers: {
+          "Content-Type": "application/json",
+          ...(currentUser?.token ? { Authorization: "Bearer " + currentUser.token } : {}),
+          ...(options.headers || {})
+        }
+      });
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok) throw new Error(data.error || data.message || "Lỗi kết nối Worker (" + res.status + ")");
+      return data;
+    }
+
+    function renderUI() {
+      const isLogged = !!currentUser;
+      const role = currentUser?.role || "guest";
+      const isCtv = role === "ctv" || role === "admin";
+
+      $("btnOpenAuth").textContent = isLogged ? currentUser.username : "Đăng Nhập";
+      $("btnLogout").style.display = isLogged ? "inline-flex" : "none";
+
+      $("statBalance").textContent = fmt(currentUser?.balance || 0);
+      $("statSpent").textContent = fmt(currentUser?.spent || 0);
+      $("statDeposited").textContent = fmt(currentUser?.deposited || 0);
+
+      // CTV section strictly unlocked only when Admin grants role === 'ctv' (or admin)
+      $("ctvLockedBox").style.display = isCtv ? "none" : "block";
+      $("ctvUnlockedBox").style.display = isCtv ? "block" : "none";
+
+      const badge = $("roleBadge");
+      const desc = $("roleDesc");
+      badge.className = "badge";
+      if (!isLogged) {
+        badge.textContent = "Chưa đăng nhập";
+        desc.textContent = "Quyền CTV (550đ/1h) do Admin cấp riêng.";
+      } else if (isCtv) {
+        badge.textContent = role === "admin" ? "Admin (550đ/1h)" : "CTV (550đ/1h)";
+        badge.classList.add("badge-ctv");
+        desc.textContent = "Đã mở khóa gói ưu đãi CTV 550đ/key 1h.";
+      } else {
+        badge.textContent = "Khách hàng (700đ/1h)";
+        badge.classList.add("badge-user");
+        desc.textContent = "Tài khoản thường. Liên hệ Admin để được cấp quyền CTV.";
+      }
+
+      updateTotals();
+    }
+
+    function updateTotals() {
+      const qu = Math.max(1, parseInt($("qtyUserInput").value || 1, 10));
+      $("qtyUserInput").value = qu;
+      $("totalUser").textContent = fmt(qu * PRICES.user);
+
+      const qc = Math.max(1, parseInt($("qtyCtvInput").value || 1, 10));
+      $("qtyCtvInput").value = qc;
+      $("totalCtv").textContent = fmt(qc * PRICES.ctv);
+    }
+
+    function setAuthTab(mode) {
+      authMode = mode;
+      $("tabLogin").classList.toggle("active", mode === "login");
+      $("tabRegister").classList.toggle("active", mode === "register");
+      if (mode === "login") {
+        $("btnSubmitAuth").textContent = "Đăng Nhập Ngay";
+        $("authHint").innerHTML = "Nếu đăng nhập bằng tài khoản CTV do Admin cấp, chuyên mục <strong>CTV 550đ/key 1h</strong> sẽ tự động mở khóa.";
+      } else {
+        $("btnSubmitAuth").textContent = "Đăng Ký Khách Hàng";
+        $("authHint").innerHTML = "Tài khoản đăng ký mới là <strong>Khách hàng (700đ/key)</strong>. Quyền CTV (550đ/key) chỉ do Admin cấp riêng.";
+      }
+    }
+
+    async function submitAuth() {
+      const username = $("authUser").value.trim();
+      const password = $("authPass").value.trim();
+      if (!username || !password) return toast("Vui lòng nhập đủ tài khoản và mật khẩu");
+
+      try {
+        if (authMode === "login") {
+          const data = await api("/api/login", {
+            method: "POST",
+            body: JSON.stringify({ username, password })
+          });
+          currentUser = { ...(data.user || data), username: data.user?.username || username, token: data.token || "" };
+          toast("Đăng nhập thành công!");
+        } else {
+          // Force regular 'user' role on self-registration
+          const data = await api("/api/register", {
+            method: "POST",
+            body: JSON.stringify({ username, password, role: "user" })
+          });
+          currentUser = { ...(data.user || data), username, role: "user", balance: 0, spent: 0, deposited: 0, token: data.token || "" };
+          toast("Đăng ký tài khoản Khách hàng thành công!");
+        }
+        localStorage.setItem("pcv_user", JSON.stringify(currentUser));
+        renderUI();
+        closeModal("authModal");
+      } catch (err) {
+        toast(err.message);
+      }
+    }
+
+    async function buyKeys(type) {
+      if (!currentUser) {
+        openModal("authModal");
+        return toast("Vui lòng đăng nhập trước khi mua key");
+      }
+      if (type === "ctv" && currentUser.role !== "ctv" && currentUser.role !== "admin") {
+        return toast("Tài khoản của bạn chưa được Admin cấp quyền CTV!");
+      }
+      const qty = Math.max(1, parseInt($(type === "ctv" ? "qtyCtvInput" : "qtyUserInput").value || 1, 10));
+      try {
+        const data = await api("/api/buy", {
+          method: "POST",
+          body: JSON.stringify({ username: currentUser.username, quantity: qty, type })
+        });
+        const newKeys = data.keys || (data.key ? [data.key] : []);
+        if (newKeys.length) {
+          myKeys = [...newKeys.map(k => ({ key: k, type, time: new Date().toLocaleString("vi-VN") })), ...myKeys];
+          localStorage.setItem("pcv_keys", JSON.stringify(myKeys));
+        }
+        if (typeof data.balance === "number") currentUser.balance = data.balance;
+        if (typeof data.spent === "number") currentUser.spent = data.spent;
+        localStorage.setItem("pcv_user", JSON.stringify(currentUser));
+        renderUI();
+        loadStatsAndTop();
+        toast("Mua thành công " + qty + " key!");
+        openMyKeys();
+      } catch (err) {
+        toast(err.message);
+      }
+    }
+
+    function openMyKeys() {
+      const box = $("myKeysList");
+      if (!myKeys.length) {
+        box.innerHTML = '<div class="empty-state">Bạn chưa mua key nào.</div>';
+      } else {
+        box.innerHTML = myKeys.map((item, i) => `
+          <div class="key-item">
+            <div>
+              <div class="key-code">${item.key}</div>
+              <div class="info-sub">${item.type === "ctv" ? "CTV 550đ" : "Khách 700đ"} • ${item.time}</div>
+            </div>
+            <button type="button" class="btn btn-dark btn-sm" onclick="copyKey(${i})">Copy</button>
+          </div>
+        `).join("");
+      }
+      openModal("keysModal");
+    }
+
+    window.copyKey = function(idx) {
+      const k = myKeys[idx]?.key;
+      if (!k) return;
+      navigator.clipboard?.writeText(k).then(() => toast("Đã copy key!")).catch(() => toast(k));
+    };
+
+    async function loadStatsAndTop() {
+      try {
+        const st = await api("/api/stats").catch(() => null);
+        if (st && typeof st.stock === "number") $("statStock").textContent = st.stock;
+      } catch {}
+
+      try {
+        const data = await api("/api/leaderboard");
+        const list = Array.isArray(data) ? data : (data.leaderboard || data.users || []);
+        const topList = $("topList");
+        const topEmpty = $("topEmpty");
+        if (!list.length) {
+          topList.innerHTML = "";
+          topEmpty.style.display = "block";
+        } else {
+          topEmpty.style.display = "none";
+          topList.innerHTML = list.slice(0, 10).map((u, idx) => `
+            <div class="top-item">
+              <span><strong>#${idx + 1}</strong> ${u.username || u.name}</span>
+              <span style="color: var(--cyan); font-weight: 600;">${u.keys || u.purchased || 0} key • ${fmt(u.deposited || u.total || 0)}</span>
+            </div>
+          `).join("");
+        }
+      } catch {
+        $("topList").innerHTML = "";
+        $("topEmpty").style.display = "block";
+      }
+    }
+
+    async function adminSetRole(role) {
+      const adminKey = $("adminKeyInput").value.trim();
+      const username = $("adminRoleUser").value.trim();
+      if (!adminKey) return toast("Vui lòng nhập Mã Admin");
+      if (!username) return toast("Vui lòng nhập tên tài khoản");
+
+      try {
+        await api("/api/admin/set-role", {
+          method: "POST",
+          headers: { "x-admin-key": adminKey },
+          body: JSON.stringify({ username, role, adminKey })
+        });
+        toast(role === "ctv" ? `Đã cấp quyền CTV cho ${username}` : `Đã thu hồi quyền CTV của ${username}`);
+        if (currentUser && currentUser.username === username) {
+          currentUser.role = role;
+          localStorage.setItem("pcv_user", JSON.stringify(currentUser));
+          renderUI();
+        }
+      } catch (err) {
+        toast(err.message);
+      }
+    }
+
+    document.addEventListener("DOMContentLoaded", () => {
+      renderUI();
+      loadStatsAndTop();
+
+      $("btnOpenAuth").addEventListener("click", () => openModal("authModal"));
+      $("btnCtvLoginPrompt").addEventListener("click", () => { setAuthTab("login"); openModal("authModal"); });
+      $("btnOpenAdmin").addEventListener("click", () => openModal("adminModal"));
+      $("btnOpenDeposit").addEventListener("click", () => openModal("depositModal"));
+      $("btnOpenMyKeys").addEventListener("click", openMyKeys);
+      $("btnJumpBuy").addEventListener("click", () => $("buySection").scrollIntoView({ behavior: "smooth" }));
+      $("btnRefreshTop").addEventListener("click", () => { loadStatsAndTop(); toast("Đã làm mới bảng Top"); });
+
+      document.querySelectorAll("[data-close]").forEach(btn => {
+        btn.addEventListener("click", () => closeModal(btn.dataset.close));
+      });
+
+      $("tabLogin").addEventListener("click", () => setAuthTab("login"));
+      $("tabRegister").addEventListener("click", () => setAuthTab("register"));
+      $("btnSubmitAuth").addEventListener("click", submitAuth);
+      $("btnLogout").addEventListener("click", () => {
+        currentUser = null;
+        localStorage.removeItem("pcv_user");
+        renderUI();
+        closeModal("authModal");
+        toast("Đã đăng xuất");
+      });
+
+      $("qtyUserMinus").addEventListener("click", () => { $("qtyUserInput").value = Math.max(1, parseInt($("qtyUserInput").value || 1) - 1); updateTotals(); });
+      $("qtyUserPlus").addEventListener("click", () => { $("qtyUserInput").value = parseInt($("qtyUserInput").value || 1) + 1; updateTotals(); });
+      $("qtyUserInput").addEventListener("input", updateTotals);
+
+      $("qtyCtvMinus").addEventListener("click", () => { $("qtyCtvInput").value = Math.max(1, parseInt($("qtyCtvInput").value || 1) - 1); updateTotals(); });
+      $("qtyCtvPlus").addEventListener("click", () => { $("qtyCtvInput").value = parseInt($("qtyCtvInput").value || 1) + 1; updateTotals(); });
+      $("qtyCtvInput").addEventListener("input", updateTotals);
+
+      $("btnBuyUser").addEventListener("click", () => buyKeys("user"));
+      $("btnBuyCtv").addEventListener("click", () => buyKeys("ctv"));
+
+      $("btnCreateDeposit").addEventListener("click", () => {
+        const amt = parseInt($("depositAmount").value || 0, 10);
+        if (amt < 5000) return toast("Số tiền nạp tối thiểu là 5.000 đ");
+        if (!currentUser) { openModal("authModal"); return toast("Vui lòng đăng nhập trước khi nạp tiền"); }
+        $("depositInfo").style.display = "block";
+        $("depositInfo").innerHTML = `Số tiền: <strong>${fmt(amt)}</strong><br>Nội dung chuyển khoản: <strong>NAP ${currentUser.username}</strong><br>(Gửi bill cho Admin để cộng số dư)`;
+      });
+
+      $("btnAdminAddKeys").addEventListener("click", async () => {
+        const adminKey = $("adminKeyInput").value.trim();
+        const keys = $("adminKeysInput").value.split(/\r?\n/).map(s => s.trim()).filter(Boolean);
+        if (!adminKey || !keys.length) return toast("Nhập Mã Admin và danh sách key");
+        try {
+          await api("/api/admin/keys", {
+            method: "POST",
+            headers: { "x-admin-key": adminKey },
+            body: JSON.stringify({ keys, adminKey })
+          });
+          $("adminKeysInput").value = "";
+          loadStatsAndTop();
+          toast("Đã thêm " + keys.length + " key vào kho!");
+        } catch (err) { toast(err.message); }
+      });
+
+      $("btnAdminAddBalance").addEventListener("click", async () => {
+        const adminKey = $("adminKeyInput").value.trim();
+        const username = $("adminBalanceUser").value.trim();
+        const amount = parseInt($("adminBalanceAmount").value || 0, 10);
+        if (!adminKey || !username || !amount) return toast("Nhập đủ thông tin");
+        try {
+          await api("/api/admin/balance", {
+            method: "POST",
+            headers: { "x-admin-key": adminKey },
+            body: JSON.stringify({ username, amount, adminKey })
+          });
+          toast(`Đã cộng ${fmt(amount)} cho ${username}`);
+          loadStatsAndTop();
+        } catch (err) { toast(err.message); }
+      });
+
+      $("btnAdminGrantCtv").addEventListener("click", () => adminSetRole("ctv"));
+      $("btnAdminRevokeCtv").addEventListener("click", () => adminSetRole("user"));
+    });
+  </script>
+</body>
+</html>
